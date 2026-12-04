@@ -1,6 +1,4 @@
 <div align="center">
-  <img src="https://gitlab.rrze.fau.de/gi60wedo/portfolio/-/raw/main/public/vishwa-ai-portrait.jpg" width="150" alt="Vishwa Balasubramanian" />
-
   # Vishwa Balasubramanian
 
   **Data Scientist · Applied AI Engineer · ML Researcher**
