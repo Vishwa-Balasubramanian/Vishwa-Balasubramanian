@@ -23,12 +23,12 @@
 
 | Project | What it delivers | Stack |
 |---|---|---|
-| [ClinGraph AI](https://github.com/Vishwa-Balasubramanian/DOKU) | Voice-enabled clinical assistant with evidence-linked answers and patient knowledge graphs | TypeScript, Python, LLMs |
-| [ScoutFlow](https://github.com/Vishwa-Balasubramanian/scout_flow) | AI-assisted technology scouting, semantic ranking, research briefs, chat, and exports | React, TypeScript, Supabase, OpenAI |
+| [ClinGraph AI](https://github.com/Vishwa-Balasubramanian/DOKU) | Voice-enabled clinical assistant with evidence-linked answers and patient knowledge graphs | Python, LLMs, Knowledge Graphs |
+| [ScoutFlow](https://github.com/Vishwa-Balasubramanian/scout_flow) | AI-assisted technology scouting, semantic ranking, research briefs, chat, and exports | Supabase, OpenAI, Semantic Search |
 | [Reliable Forecast Evaluation](https://github.com/Vishwa-Balasubramanian/strat_master_thesis) | Representative stratification and cross-validation for time-series benchmarks | Python, PyTorch, TSF |
 | [Favorita Sales Forecasting](https://github.com/Vishwa-Balasubramanian/time_series_store_sale_forecasting) | Leakage-safe forecasting pipeline with GPU experiments and reproducible evaluation | Python, LightGBM, CatBoost |
-| [Product Minds on Wheels](https://github.com/Vishwa-Balasubramanian/PMW-Product-Minds-on-Wheels-) | Evidence-driven automotive product decisions with auditable requirements | TypeScript, Python, AI |
-| [Local Chat](https://github.com/Vishwa-Balasubramanian/local_model) | Private, local-first conversational interface for open models through Ollama | FastAPI, JavaScript, Ollama |
+| [Product Minds on Wheels](https://github.com/Vishwa-Balasubramanian/PMW-Product-Minds-on-Wheels-) | Evidence-driven automotive product decisions with auditable requirements | Python, AI, Decision Intelligence |
+| [Local Chat](https://github.com/Vishwa-Balasubramanian/local_model) | Private, local-first conversational interface for open models through Ollama | FastAPI, Ollama, Local LLMs |
 
 ### Technical focus
 
@@ -37,8 +37,6 @@
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=111827" alt="Power BI" />
 </p>
