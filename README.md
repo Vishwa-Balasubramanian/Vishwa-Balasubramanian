@@ -15,7 +15,6 @@
 ### About me
 
 - M.Sc. Data Science student at **Friedrich-Alexander-Universität Erlangen–Nürnberg**.
-- 1.5+ years of industry and research experience in applied machine learning and data science.
 - Building with **LLMs, RAG, agentic AI, medical AI, time-series forecasting, computer vision, and federated learning**.
 - Based near Erlangen, Germany, and open to relocation.
 
