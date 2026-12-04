@@ -1,9 +1,9 @@
 <div align="center">
-  # Vishwa Balasubramanian
+  <h1>Vishwa Balasubramanian</h1>
 
-  **Data Scientist · Applied AI Engineer · ML Researcher**
+  <p><strong>Data Scientist · Applied AI Engineer · ML Researcher</strong></p>
 
-  Building reliable AI systems for healthcare, forecasting, research, and real-world decision support.
+  <p>Building reliable AI systems for healthcare, forecasting, research, and real-world decision support.</p>
 
   [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge)](https://gi60wedo.pages.rrze.fau.de/portfolio/)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vishwa-balasubramanian-857388200/)
